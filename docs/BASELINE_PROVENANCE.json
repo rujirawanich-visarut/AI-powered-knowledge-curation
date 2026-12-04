@@ -1,0 +1,773 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "scope": "Selected author-supplied source; byte identity is not rights clearance or host validation.",
+  "files": [
+    {
+      "path": "skills/polymath-cartographer/examples/chart-review.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "995283d53f96f62ad1cf1acecbaa2116c8dd65a7a994b8eb75769d5662c54827",
+      "imported_sha256": "995283d53f96f62ad1cf1acecbaa2116c8dd65a7a994b8eb75769d5662c54827",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/evidence-explorer.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "33f5da7f6245738d150c08378f697004cd944a42c4dca32af5237889b54e416e",
+      "imported_sha256": "33f5da7f6245738d150c08378f697004cd944a42c4dca32af5237889b54e416e",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/graph-review.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "53655db7706d6f5eeeb19a6e3dfa1df8d14ab5069a458a799f27f329e3f727f1",
+      "imported_sha256": "53655db7706d6f5eeeb19a6e3dfa1df8d14ab5069a458a799f27f329e3f727f1",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/layered-presentation-review.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1847a279c401922ccc94fbe751631b7046a9123e639ccd65c5adfe147f985b90",
+      "imported_sha256": "1847a279c401922ccc94fbe751631b7046a9123e639ccd65c5adfe147f985b90",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/metaphor-review.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "cf96742a460bfee034fb3e23fc1bc8ae7c783a85a38436178fd5a609253076b6",
+      "imported_sha256": "cf96742a460bfee034fb3e23fc1bc8ae7c783a85a38436178fd5a609253076b6",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/recorded-trace.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "7fbcc65ddcc88d088bba6125514f43d2e4b50a6ccd3ce9e226d5ccb89e3cf948",
+      "imported_sha256": "7fbcc65ddcc88d088bba6125514f43d2e4b50a6ccd3ce9e226d5ccb89e3cf948",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/examples/sequence-model.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "386aea990ecac4454ed20e8c6d60bc3638e7e75c039e0c0b59b0e473ee02da8e",
+      "imported_sha256": "386aea990ecac4454ed20e8c6d60bc3638e7e75c039e0c0b59b0e473ee02da8e",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/NOTICE.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "03aa6a9799016960758c070a5991333a25c602512bca51637ae17a982bc8d730",
+      "imported_sha256": "03aa6a9799016960758c070a5991333a25c602512bca51637ae17a982bc8d730",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/bounded-interpretation.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "accd5b8962443c7fcb73b395772cb2e5808d081dae53437ac64de1dcbc4656af",
+      "imported_sha256": "accd5b8962443c7fcb73b395772cb2e5808d081dae53437ac64de1dcbc4656af",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/chart-analysis.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "97394d8b1bcb5d9c429c10ca706fd4239113784689020bb678094ff51a5e0842",
+      "imported_sha256": "97394d8b1bcb5d9c429c10ca706fd4239113784689020bb678094ff51a5e0842",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/cross-domain-relational-matrix.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "6e34b5f558ff618bac226a900d737273f36c0be2df5f8c28a6ba5658029b11be",
+      "imported_sha256": "6e34b5f558ff618bac226a900d737273f36c0be2df5f8c28a6ba5658029b11be",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/evidence-and-output.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "10af2bf8f23e42708fef7764ec940f29808e51d70077d5fec1ccf35d64952578",
+      "imported_sha256": "10af2bf8f23e42708fef7764ec940f29808e51d70077d5fec1ccf35d64952578",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/evidence-search.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "855abb8e714b19e3a888c41d7ce3a5427cb05146d946784513772a8e8cd09ea2",
+      "imported_sha256": "855abb8e714b19e3a888c41d7ce3a5427cb05146d946784513772a8e8cd09ea2",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/governed-artifact-review.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "cc11aa81909bf90eee7bb83f5027b71f8c95db910aa14173ab6ff00c11898f51",
+      "imported_sha256": "cc11aa81909bf90eee7bb83f5027b71f8c95db910aa14173ab6ff00c11898f51",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/graph-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "54cbe158a4b06876932bf9b1ec2821349a2a12fd952c3f84bb83e4c9bde910cd",
+      "imported_sha256": "54cbe158a4b06876932bf9b1ec2821349a2a12fd952c3f84bb83e4c9bde910cd",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/presentation-pack-analysis.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "ee6e9fea6833c5c195118141ead8499f454a042b80f76a7e3063801087541fba",
+      "imported_sha256": "ee6e9fea6833c5c195118141ead8499f454a042b80f76a7e3063801087541fba",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/representation-comparison.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "c8857ff7e078e8c66ebec8ec080ad0968d0ba422dbd0c4e7b65f34a4e8483207",
+      "imported_sha256": "c8857ff7e078e8c66ebec8ec080ad0968d0ba422dbd0c4e7b65f34a4e8483207",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/trace-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "7d0f27c5df2c09e0529bfa9907e28b6c1543252698428ad9a61a4c02934885bf",
+      "imported_sha256": "7d0f27c5df2c09e0529bfa9907e28b6c1543252698428ad9a61a4c02934885bf",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/references/visual-brief.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "86c40cd9fc8b01a9d91e6e1cef6d3e512b60b6dc973ebf59f03d3edb55736a9a",
+      "imported_sha256": "86c40cd9fc8b01a9d91e6e1cef6d3e512b60b6dc973ebf59f03d3edb55736a9a",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/scripts/analyze_graph.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "8156e255a2ee9785f7012a6d3f1c6abf2e3698990971cdfded8fd95ad56f508b",
+      "imported_sha256": "8156e255a2ee9785f7012a6d3f1c6abf2e3698990971cdfded8fd95ad56f508b",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/scripts/compare_trace.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "c311391771c369a2271be6784de9a265cd5b4c1a985c65a840be9ca3e156ef87",
+      "imported_sha256": "c311391771c369a2271be6784de9a265cd5b4c1a985c65a840be9ca3e156ef87",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-cartographer/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "02d5918bc59825a0f00895e43e3f2c3adcbb99259eeae4af943c56df980cde9e",
+      "imported_sha256": "91c82bbfa9bb96d6ea17fd20022cd92ec00f746cfa554011830099d7e912b4fb",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "skills/polymath-data-explorer/examples/bounded-data-reading.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "7e21747280ca17ffe6ee19d27d205fb64ba6b93547aa1896579141814a2cee2d",
+      "imported_sha256": "7e21747280ca17ffe6ee19d27d205fb64ba6b93547aa1896579141814a2cee2d",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/examples/exploration-request.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "b8386e45dddeca9ef17aa7098764990f28845d6432fbfe6d5da9cb4c3e0939cb",
+      "imported_sha256": "b8386e45dddeca9ef17aa7098764990f28845d6432fbfe6d5da9cb4c3e0939cb",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/data-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "a169fb168e96c23365b7aaa477e28b1d6eab9cc425d51e7f7e6ee02b08f0edc4",
+      "imported_sha256": "a169fb168e96c23365b7aaa477e28b1d6eab9cc425d51e7f7e6ee02b08f0edc4",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/interpretation-boundaries.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "a56add3437cb20f5fdd9754822f8020637b2ae49a72b38baec763a2606d3d076",
+      "imported_sha256": "a56add3437cb20f5fdd9754822f8020637b2ae49a72b38baec763a2606d3d076",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/references/runtime-and-recovery.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "9088206b1338def54a9520633d74ff7cbb5ecebf714d35a90e16c78fc50986e2",
+      "imported_sha256": "9088206b1338def54a9520633d74ff7cbb5ecebf714d35a90e16c78fc50986e2",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/scripts/explore_data.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "f05ab9d423579ee457504075e1622130ce0d0a6e34bed4976748a211e1a469fe",
+      "imported_sha256": "f05ab9d423579ee457504075e1622130ce0d0a6e34bed4976748a211e1a469fe",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/scripts/render_plots.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1f966b4787fbbd861b8ea68747e397178299ab65056d77ba340b4edc441b6e8e",
+      "imported_sha256": "1f966b4787fbbd861b8ea68747e397178299ab65056d77ba340b4edc441b6e8e",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-data-explorer/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "ece445bb739615d37da3b8ea0574a6840fbd5ddb22250bb596e2c92a834498cf",
+      "imported_sha256": "64d38968ba23e508625f81a3d1d1226a173554a59b23caeaf1dd1e0f4660855d",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "skills/polymath-document-steward/assets/design-tokens.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "105a08cafabce2ac346eabfd580c0e9306cf462a4fafae12d9d8854a2ef63290",
+      "imported_sha256": "105a08cafabce2ac346eabfd580c0e9306cf462a4fafae12d9d8854a2ef63290",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/examples/evidence-report.content.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "59979f4ced28468613815ed2358c6993687982c5321803025a18a568d1a569be",
+      "imported_sha256": "59979f4ced28468613815ed2358c6993687982c5321803025a18a568d1a569be",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/examples/evidence-report.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "8a015d0220a3c0e9f1de1c55e6b07b8872ccadedfa224c3e47411101a8368bf9",
+      "imported_sha256": "8a015d0220a3c0e9f1de1c55e6b07b8872ccadedfa224c3e47411101a8368bf9",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/references/content-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "95f1e685582d060f75912b8834791e6bd90d024beb272b9270a2cd6134489e16",
+      "imported_sha256": "95f1e685582d060f75912b8834791e6bd90d024beb272b9270a2cd6134489e16",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/references/design-presets.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1c8a125ce985a402cf7f3596e0186d0da1ff46379d43ae79237ac4f1fff20825",
+      "imported_sha256": "1c8a125ce985a402cf7f3596e0186d0da1ff46379d43ae79237ac4f1fff20825",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/references/fidelity-and-visual-review.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "96beeea631de011f5bcddeab7beaf2529db92deb4cabdff705387640ac678dbc",
+      "imported_sha256": "96beeea631de011f5bcddeab7beaf2529db92deb4cabdff705387640ac678dbc",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/references/review-first-workflow.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "b19bfa78e64a114c087d0f3db11e0cfe75becf8551f43b5737c605f14e82c260",
+      "imported_sha256": "b19bfa78e64a114c087d0f3db11e0cfe75becf8551f43b5737c605f14e82c260",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/references/runtime-operations.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "24bdad8da60949e930d5d65458ad5c01b04e99877a64d7e0166dec7e3abb2ca4",
+      "imported_sha256": "24bdad8da60949e930d5d65458ad5c01b04e99877a64d7e0166dec7e3abb2ca4",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/check_document_fidelity.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "f832e599f2b10c567b174562b6bffb1f0ad05190b4038c19621a6948472113f9",
+      "imported_sha256": "f832e599f2b10c567b174562b6bffb1f0ad05190b4038c19621a6948472113f9",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/document_contract.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "75ae319085e68737d3885246604555af3099153789297e3d5f8b7f49e555f7c4",
+      "imported_sha256": "75ae319085e68737d3885246604555af3099153789297e3d5f8b7f49e555f7c4",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/prepare_document.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "bf22f41811469b286a7c1882b754c4d6488073e09b10664fc395ed0c0eb9ec6d",
+      "imported_sha256": "bf22f41811469b286a7c1882b754c4d6488073e09b10664fc395ed0c0eb9ec6d",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/scripts/render_docx.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "f2a0f34622ee15820c5b25c9a8e9c087e9646cce841201edaf76b17cda262f26",
+      "imported_sha256": "f2a0f34622ee15820c5b25c9a8e9c087e9646cce841201edaf76b17cda262f26",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-document-steward/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "c7b4c1d72a4405f7b12876304b01a0552cd1da28354d017464238b0aec126aed",
+      "imported_sha256": "cdb5415928b176893aec59eb85392b352ed49ee0c60c916a8263380372545c29",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "skills/polymath-learning-lab/examples/one-evidence-three-practices.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "755f64f4c5c51c87214c28eaaaa95d34b41acc8393c291663b35184ac2e94350",
+      "imported_sha256": "755f64f4c5c51c87214c28eaaaa95d34b41acc8393c291663b35184ac2e94350",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/examples/transfer-and-revision.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1d217f67dde5a01233a5062f8e3ac83f5f8a27e9cc39a880614fde9bb0ab3550",
+      "imported_sha256": "1d217f67dde5a01233a5062f8e3ac83f5f8a27e9cc39a880614fde9bb0ab3550",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/attempt-and-feedback.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "0dce77028e1aa04b914908995befbe719d8b4f5eb12fc3dbd51b5a4355b87885",
+      "imported_sha256": "0dce77028e1aa04b914908995befbe719d8b4f5eb12fc3dbd51b5a4355b87885",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/conversation-rehearsal.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "0e6dcc3c34ef15a096f43ef1d7817bfc759eabe2eca8218d53c50e0e49bd3380",
+      "imported_sha256": "0e6dcc3c34ef15a096f43ef1d7817bfc759eabe2eca8218d53c50e0e49bd3380",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/handoffs-and-runtime.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "23ac8c4b9e43afa6a84a993a4e8ed4ab6b3ce9b75dd0fdcc62397c8a6a6e3d55",
+      "imported_sha256": "23ac8c4b9e43afa6a84a993a4e8ed4ab6b3ce9b75dd0fdcc62397c8a6a6e3d55",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/learning-loop.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "0675bff2b04242023de04b482a697931d4bef3ca8083ec158f9228c10d626258",
+      "imported_sha256": "0675bff2b04242023de04b482a697931d4bef3ca8083ec158f9228c10d626258",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/references/maker.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "22742d048d0ccd7a8dcc4e800eacf0676833771438132205db350e36f84f24d9",
+      "imported_sha256": "22742d048d0ccd7a8dcc4e800eacf0676833771438132205db350e36f84f24d9",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-learning-lab/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d94532350126f176d35d53d83449785ebe1cb94c5dc3fbb75a5ec71a0b272970",
+      "imported_sha256": "f760435f8ac1c6a3fc07428c43017c2a99e5410fa3c7172fcdda601202a7957d",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/executive-decision-routing.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "95a9d194e7a7f98824ecf9c57378e2b1a32752b38e6fd4893782a297cc6a09d5",
+      "imported_sha256": "95a9d194e7a7f98824ecf9c57378e2b1a32752b38e6fd4893782a297cc6a09d5",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-executive-one-pager.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "9237ecbb0452cc7594dc8631226c995a468315b788e88e2671b82c9edb8d84ef",
+      "imported_sha256": "9237ecbb0452cc7594dc8631226c995a468315b788e88e2671b82c9edb8d84ef",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-policy-summary.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "0063ae982e31f7f3beeceaf04dcbe96c0d3eb321362f93635e57c0a552e12491",
+      "imported_sha256": "0063ae982e31f7f3beeceaf04dcbe96c0d3eb321362f93635e57c0a552e12491",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/governed-strategic-options.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "270a52da12bc5bb3b8efaf597c8b3d9247010681d55bb94d4e0d2c6f8c1410b6",
+      "imported_sha256": "270a52da12bc5bb3b8efaf597c8b3d9247010681d55bb94d4e0d2c6f8c1410b6",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/minimal-story-packet.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d37e5eee5e7010a62616323842b0c6d0f613cb694fe30e61a579178e48e15d4b",
+      "imported_sha256": "d37e5eee5e7010a62616323842b0c6d0f613cb694fe30e61a579178e48e15d4b",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/shared-evidence-three-audiences.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "44d8412c6f447b6528ec6b66b562ab522325117f199695ce3274ab13b4343c5d",
+      "imported_sha256": "44d8412c6f447b6528ec6b66b562ab522325117f199695ce3274ab13b4343c5d",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/simple-visual-bypass.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1eb20e1d427b5dec8a893f46c130f59a216f763cfa0ab4a18c61b9140d38b855",
+      "imported_sha256": "1eb20e1d427b5dec8a893f46c130f59a216f763cfa0ab4a18c61b9140d38b855",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/strategic-facilitation-routing.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "e1efd5f4923f10ed961994d3c93682db924d22dd75dd7960ddce8af5822681bd",
+      "imported_sha256": "e1efd5f4923f10ed961994d3c93682db924d22dd75dd7960ddce8af5822681bd",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/examples/transformation-routing.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "c93b641ed22fa20ca7b0f214bd302f35472d9317852c6077fc831170c7ef9898",
+      "imported_sha256": "c93b641ed22fa20ca7b0f214bd302f35472d9317852c6077fc831170c7ef9898",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/discovery-feedback.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "6665c661b75b290ad2937a26f49281093f756b72539f633e13aafc0ab4e693ea",
+      "imported_sha256": "6665c661b75b290ad2937a26f49281093f756b72539f633e13aafc0ab4e693ea",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/executive-decision-one-pager.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "27c8422830d13adc4fd7016db2f29cb680a46931b8ebc97be01a28b1d4fbed8c",
+      "imported_sha256": "27c8422830d13adc4fd7016db2f29cb680a46931b8ebc97be01a28b1d4fbed8c",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/framework-selection.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "ccc8df29b93f6c1ca23c3927e6278bd2f45178b9d8f4d34935b8bef1694ee802",
+      "imported_sha256": "ccc8df29b93f6c1ca23c3927e6278bd2f45178b9d8f4d34935b8bef1694ee802",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/governed-artifact-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d1a9bd5dad51063661095dab91e9251cd140769992feb57a0c254d913fe4e852",
+      "imported_sha256": "d1a9bd5dad51063661095dab91e9251cd140769992feb57a0c254d913fe4e852",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/meaning-and-story-contract.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "70440ddaebc72cc870ecf58db07a80389dafa7bde857c6ee431ec7a2acc8284f",
+      "imported_sha256": "70440ddaebc72cc870ecf58db07a80389dafa7bde857c6ee431ec7a2acc8284f",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/narrative-routing.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "041ac1839eef92d7cae3aa2d9c74d92449e0fd373d91e7b9059a1bdb0b16298d",
+      "imported_sha256": "041ac1839eef92d7cae3aa2d9c74d92449e0fd373d91e7b9059a1bdb0b16298d",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/runtime-and-recovery.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "63ace7e31f402b0d51f21fa3b6f089429b85ee284b478fab6de6691b38552b5e",
+      "imported_sha256": "63ace7e31f402b0d51f21fa3b6f089429b85ee284b478fab6de6691b38552b5e",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/steward-handoff.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "f657d6842d1bec016f96dd3c8c3d3a283d5479e501f9e5d5a04074ac20ace559",
+      "imported_sha256": "f657d6842d1bec016f96dd3c8c3d3a283d5479e501f9e5d5a04074ac20ace559",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/references/strategic-facilitation.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "eeaf15ccac89580fb4832bfad53d2e4b66e296c29b25a256bc210d31997004d9",
+      "imported_sha256": "eeaf15ccac89580fb4832bfad53d2e4b66e296c29b25a256bc210d31997004d9",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/scripts/check_story_packet.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d0d95c4cf360d177f199fb6e9d40b7719a988d6fdc5d2ed7e55fb6235e130bc2",
+      "imported_sha256": "d0d95c4cf360d177f199fb6e9d40b7719a988d6fdc5d2ed7e55fb6235e130bc2",
+      "changes": []
+    },
+    {
+      "path": "skills/polymath-story-architect/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "5ec501b9be8b87e6b76732725f1d78ba6058eed53287a7827ce3126dca28adf4",
+      "imported_sha256": "671a46058a8c02a8f7789558bbe36cbfda4580410c8c791278b8e8e64268a9b3",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "skills/research-companion/examples/research-and-omission-cases.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "5e06e21d325880e18a44ab2dc3fd57ebecc3e2619c7b93cd958b075dec9d7356",
+      "imported_sha256": "5e06e21d325880e18a44ab2dc3fd57ebecc3e2619c7b93cd958b075dec9d7356",
+      "changes": []
+    },
+    {
+      "path": "skills/research-companion/references/evidence-and-claims.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "dc80bc89338ee1bbbaa8193785763619348538f32c361f07e86455f672948045",
+      "imported_sha256": "dc80bc89338ee1bbbaa8193785763619348538f32c361f07e86455f672948045",
+      "changes": []
+    },
+    {
+      "path": "skills/research-companion/references/research-workflow.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1073e8ca59de6f608d32d25dab1d3edbda52f558cdc0267b9be05bdbd0ddc2fb",
+      "imported_sha256": "1073e8ca59de6f608d32d25dab1d3edbda52f558cdc0267b9be05bdbd0ddc2fb",
+      "changes": []
+    },
+    {
+      "path": "skills/research-companion/SKILL.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "b602e0244314fd0d9adf20699e48136869d0e6911d8a9b37f7c91802f5357cba",
+      "imported_sha256": "b081e62b60b3d1392525a10831390df3b742a7cfd1ccfb08bb64b8f91f61ef6f",
+      "changes": [
+        "Tighten discovery description with explicit sibling negative boundaries to prevent multi-skill overlap."
+      ]
+    },
+    {
+      "path": "LICENSE.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "916d5427bbcf4eec59c8390526d46fb5a097c1201708b00b08cb94ac3282f9fe",
+      "imported_sha256": "916d5427bbcf4eec59c8390526d46fb5a097c1201708b00b08cb94ac3282f9fe",
+      "changes": []
+    },
+    {
+      "path": "NOTICE.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d68d6a3bc99f2b5178cdee0e6a658dd6192db9a3d66b02fefbe5af86b5dad967",
+      "imported_sha256": "c815c80745c660346099f3bfa1fa907eb93b8494784203d5e3971d26549020e1",
+      "changes": [
+        "Change only project title; retain original upstream notice."
+      ]
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "738e1062b4edbc669a1631d074db248cbfe7f3ca24f1cf90c014cfb0269223a9",
+      "imported_sha256": "738e1062b4edbc669a1631d074db248cbfe7f3ca24f1cf90c014cfb0269223a9",
+      "changes": []
+    },
+    {
+      "path": ".gitignore",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "66b8d8eef856e0e443c959316733cc030c78209e57b255cff1bd70eb13b80832",
+      "imported_sha256": "66b8d8eef856e0e443c959316733cc030c78209e57b255cff1bd70eb13b80832",
+      "changes": []
+    },
+    {
+      "path": "VERSION",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "imported_sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+      "changes": []
+    },
+    {
+      "path": "requirements-dev.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "9766e44080b988a2ddc161c56bdcdea3b78a440aab665eeb686d3bd617f30314",
+      "imported_sha256": "9766e44080b988a2ddc161c56bdcdea3b78a440aab665eeb686d3bd617f30314",
+      "changes": []
+    },
+    {
+      "path": "requirements-optional.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "bf8e28a09991935f16eac2f495535f34d72aca58772a9f9de6f9a54c2354907c",
+      "imported_sha256": "bf8e28a09991935f16eac2f495535f34d72aca58772a9f9de6f9a54c2354907c",
+      "changes": []
+    },
+    {
+      "path": "tools/build_host_package.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "5884f9927b358838b072554383429c5899573561f20c853e643a74bb631555f8",
+      "imported_sha256": "02b80ab6eab60659870bc44586d1ce7c2204c9e7198bb3292f3598a390152b8a",
+      "changes": [
+        "Add selected curation resources, project-defined core identity and curation host guidance; preserve no-overwrite and inventory guards.",
+        "Emit Antigravity AGENTS.md and 5 flat model_decision .agents/rules/*.md files with 24 KB limit enforcement."
+      ]
+    },
+    {
+      "path": "tools/build_source_release.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "5f2f076a2aa50a6f43af8c1c80834aec9b1bb63a4039b9ca2e4677eedb4ec423",
+      "imported_sha256": "40d9ac5eab329215f328ad8aa637c71d0eea6f7e4cf9b998a71162b9e10413c1",
+      "changes": [
+        "Use new product namespace; preserve explicit inventory and path guards."
+      ]
+    },
+    {
+      "path": "tools/validate.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "a4f8d54b7e2000859ebbb8c4267972ddaa05a04d61cfe2333a491544825143a9",
+      "imported_sha256": "a7244d770938248aff67fcd50ede729c066f3aaec1a3c2062ec6dae8366605ab",
+      "changes": [
+        "Remove hardcoded enterprise anchor; add configurable KC_PRIVATE_ANCHOR_PATTERNS environment variable check."
+      ]
+    },
+    {
+      "path": "tools/update_license_inventory.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "ce410dc6a3b08adce93d15680f32a3ff8fffd63d8496590217fd757420392af0",
+      "imported_sha256": "ce410dc6a3b08adce93d15680f32a3ff8fffd63d8496590217fd757420392af0",
+      "changes": []
+    },
+    {
+      "path": "LICENSES/AGPL-3.0-only.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "imported_sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "changes": []
+    },
+    {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "imported_sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "changes": []
+    },
+    {
+      "path": "tests/test_helpers.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "1bd5a834d9f94bff9195dbbf93eaa60fbdf31aed10c728facdc176285b720faa",
+      "imported_sha256": "1bd5a834d9f94bff9195dbbf93eaa60fbdf31aed10c728facdc176285b720faa",
+      "changes": []
+    },
+    {
+      "path": "tests/test_packaging.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "758133f0ec13a6681419d27066aef16350388e7c2d80c0bcac23321253f1adf0",
+      "imported_sha256": "50950e546b294e7209f976e5620fc0b4d691f7210bd512ead8a13f750c62f072",
+      "changes": [
+        "Check six capabilities, seven ZIPs, new core identity and actual curation resources.",
+        "Add Antigravity native auto-load rules and concise negative-boundary skill discovery tests."
+      ]
+    },
+    {
+      "path": "tests/test_source_release.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "35846170da7244a3a27667ed8fabfd352b6877fb7c4e426d55341aaf2855443a",
+      "imported_sha256": "85c8018ba51973b477576c3c281ab99b635fdf17a819c12d4f80948e734f5cc0",
+      "changes": [
+        "Use new source-archive namespace."
+      ]
+    },
+    {
+      "path": "tests/test_validation.py",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "d9c0bc4377ad50f8e0fd5a0d7cd8af4fb0e432cc581b3b3343e59aa4a213fac2",
+      "imported_sha256": "abd593da5c3cd254d82543b5cc14f80ca68619cfdc2341301d67bae9ea6a66ec",
+      "changes": [
+        "Add unit test covering generic and env-supplied private anchor patterns."
+      ]
+    },
+    {
+      "path": "adapters/copilot/profile.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "7f8da240f6e7545518af0d7c7efeb7484ba40919d6683e5f3ccab6b728adef25",
+      "imported_sha256": "7f8da240f6e7545518af0d7c7efeb7484ba40919d6683e5f3ccab6b728adef25",
+      "changes": []
+    },
+    {
+      "path": "adapters/copilot/README.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "5eed9626e4a21898c1d2e65e4aa4c1a5c9ef4981a09d742081725e9094d54b0d",
+      "imported_sha256": "957962378a7282899c872d4cbdb34118e45abd75d2fa502e81e941c650e19b5b",
+      "changes": [
+        "Retarget selected usage guide/package names and six supporting capabilities; retain official reference and untested-host boundary."
+      ]
+    },
+    {
+      "path": "adapters/codex/profile.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "be3e8081676130ef4ed06dd6954cf8a47593f41ef4b8523edb14f610bdaedb90",
+      "imported_sha256": "be3e8081676130ef4ed06dd6954cf8a47593f41ef4b8523edb14f610bdaedb90",
+      "changes": []
+    },
+    {
+      "path": "adapters/codex/README.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "3d854a05a8540733371c0e75ebb403afd4408476200c8b228682e81dbe5729cf",
+      "imported_sha256": "5f25c4932ffa4621bc302aa2df6b85fb93bb5a812edc1d5c1c4d1b5b7a7d7084",
+      "changes": [
+        "Retarget selected usage guide/package names and six supporting capabilities; retain official reference and untested-host boundary."
+      ]
+    },
+    {
+      "path": "adapters/antigravity/profile.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "2bc72105a45171e6559819d0f44f249bd401dfbf2377350e730a631a353821f6",
+      "imported_sha256": "6758a9122217a96f23b9540912cdaef68c22434f5448a45e765ae494495e66f0",
+      "changes": [
+        "Add official Rules and Customization Discovery references and update native auto-load package binding."
+      ]
+    },
+    {
+      "path": "adapters/antigravity/README.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "88264e38cb6a9c6e1a1d8fb1003a71025ecd5cedc781dd69ac3ec2469b1e0079",
+      "imported_sha256": "31c594c70f1d35ef0aba9df333e903f8c22480e3b7d2efb7e1b1d08df05dcb91",
+      "changes": [
+        "Retarget selected usage guide/package names and six supporting capabilities; retain official reference and untested-host boundary.",
+        "Document Antigravity AGENTS.md, progressive .agents/rules/*.md, and .agents/skills auto-load layout."
+      ]
+    },
+    {
+      "path": "adapters/codex/AGENTS.md",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "7d43f3bcca5d9f434d58c0697f3a38288f8d9bec925dbb95c44eca235049a6d1",
+      "imported_sha256": "696a802427501fbcb5e36817119252579c900f3b6b941704f3127c25395dacde",
+      "changes": [
+        "Use curation role/lifecycle without changing permissions."
+      ]
+    },
+    {
+      "path": "examples/workflow.json",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "cc4f6f692bc6caa670ee5975d83b6d0019b2e5dac2e4e2213896873eea017d18",
+      "imported_sha256": "cc4f6f692bc6caa670ee5975d83b6d0019b2e5dac2e4e2213896873eea017d18",
+      "changes": []
+    },
+    {
+      "path": "examples/intake.csv",
+      "origin": "Author-supplied portable Polymath/FDE baseline 0.1.0",
+      "original_sha256": "c5ede1ac1632ed5625885da92ebd16ef05ed7a6dc88316c471b50d99ee16dda7",
+      "imported_sha256": "c5ede1ac1632ed5625885da92ebd16ef05ed7a6dc88316c471b50d99ee16dda7",
+      "changes": []
+    }
+  ],
+  "design_sources": [
+    {
+      "name": "Knowledge Curation Operating Reference",
+      "version": "3.1.0-draft",
+      "sha256": "16de0353507760601cf9fa1fa7746cfc2dbbb75b009298a7dc5a7e82075f4ec1",
+      "treatment": "Selective adaptation, not a bundled private knowledge source or authority verification"
+    },
+    {
+      "name": "Knowledge Evolution SKU",
+      "version": "0.5.0",
+      "sha256": "46ce91223c6d057b4c8af9d86cd8918068996ec2c9d12ced9c68bee38b202fe8",
+      "treatment": "Selective adaptation, not a bundled private knowledge source or authority verification"
+    },
+    {
+      "name": "Internal Octa-Spec",
+      "version": "Draft 0.1",
+      "sha256": "8fda1e6ea1288ebadb8e23a27b208b06e467fb4a0f72dff9f443a246ef2979bb",
+      "treatment": "Selective adaptation, not a bundled private knowledge source or authority verification"
+    }
+  ]
+}

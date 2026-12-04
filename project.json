@@ -1,0 +1,10 @@
+{
+  "id": "ai-knowledge-curation-harness",
+  "version": "0.1.0",
+  "core_skill": "knowledge-curation-core",
+  "resource_directories": [
+    "core",
+    "references",
+    "artifacts"
+  ]
+}

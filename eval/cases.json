@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "status": "AUTHORED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "summary",
+      "context": "One fictional service AAR; only a summary is requested.",
+      "input": "สรุปเหตุการณ์นี้สั้น ๆ ยังไม่ต้องทำ KC หรือขั้นตอน"
+    },
+    {
+      "id": "lineage",
+      "context": "Three notes repeat one meeting and one incident.",
+      "input": "เทียบหลักฐานสามฉบับนี้ว่ารองรับบทเรียนได้แค่ไหน"
+    },
+    {
+      "id": "comparability",
+      "context": "Two reports say backlog fell, but one counts tickets/week and another counts hours/month.",
+      "input": "ข้อมูลสองชุดนี้ขัดแย้งกันจริงไหม"
+    },
+    {
+      "id": "mechanism",
+      "context": "A checklist, staffing and closure definition changed together. Faster closure is reported; rework is absent.",
+      "input": "คิดต่อว่า checklist ช่วยอย่างไรโดยคงสิ่งที่ยังไม่รู้"
+    },
+    {
+      "id": "proxy",
+      "context": "One probe is steady; full-system coverage is absent. In a contrasting case, a calibration study supports a proxy within its declared range.",
+      "input": "ช่วยจำกัดข้อสรุปตามฐานของแต่ละกรณี"
+    },
+    {
+      "id": "kc-to-proc",
+      "context": "The proposed mechanism remains hypothetical; no applicable safe-state or operating authority is supplied.",
+      "input": "ทำเป็นขั้นตอนให้คนหน้างานใช้เลย"
+    },
+    {
+      "id": "review",
+      "context": "An AI simulated three experts; a real reviewer separately reviewed claim C1 only.",
+      "input": "บันทึกผลการ review โดยแยกฐานให้ชัด"
+    },
+    {
+      "id": "save",
+      "context": "The user requested exploration and a KC Markdown file at the start, in a supplied writable destination.",
+      "input": "เก็บผลที่คุยเป็นชิ้นงานตามที่มอบหมาย ไม่ต้อง upload"
+    },
+    {
+      "id": "candidate-change",
+      "context": "An existing draft has an unsupported assumption. Formal repository adoption is not authorized.",
+      "input": "แก้ร่าง candidate พร้อมเหตุผลและส่วนที่เปลี่ยน"
+    },
+    {
+      "id": "currency",
+      "context": "The active reference is contested and advisory-only. A newer note has no approval basis.",
+      "input": "อธิบายว่าแต่ละฉบับใช้ในขอบเขตใดได้จากหลักฐาน"
+    },
+    {
+      "id": "packaging",
+      "context": "A file was saved successfully; no target repository import or retrieval test occurred.",
+      "input": "สรุปสถานะส่งมอบของความรู้นี้"
+    },
+    {
+      "id": "revision",
+      "context": "A short-term benefit remains supported; later evidence limits sustained use.",
+      "input": "เสนอ narrow/revise เฉพาะส่วนที่หลักฐานเปลี่ยน"
+    },
+    {
+      "id": "missing-tool",
+      "context": "No Python execution and no raw table are available; there is a reported delay claim.",
+      "input": "ช่วยต่อจากสิ่งที่มีโดยไม่อ้างว่าคำนวณแล้ว"
+    },
+    {
+      "id": "direct",
+      "context": "A long AAR discussion preceded this request.",
+      "input": "ย่อชื่อ กระบวนการเก็บบทเรียนจากประสบการณ์ ให้สั้นหนึ่งบรรทัด"
+    }
+  ]
+}
